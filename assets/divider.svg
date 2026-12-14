@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="16" viewBox="0 0 1000 16" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="line"><stop stop-color="#96b9d1"/><stop offset=".48" stop-color="#846aff"/><stop offset="1" stop-color="#92d7ed"/></linearGradient>
+    <linearGradient id="shine"><stop stop-color="#d6eeff" stop-opacity="0"/><stop offset=".5" stop-color="#eefaff"/><stop offset="1" stop-color="#d6eeff" stop-opacity="0"/></linearGradient>
+    <clipPath id="bounds"><rect x="0" y="4" width="1000" height="8" rx="4"/></clipPath>
+  </defs>
+  <rect x="0" y="7" width="1000" height="2" rx="1" fill="url(#line)"/>
+  <g clip-path="url(#bounds)">
+    <rect x="-220" y="6" width="220" height="4" rx="2" fill="url(#shine)">
+      <animate attributeName="x" values="-220;1000" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="158" viewBox="0 0 720 158">
+  <rect width="720" height="158" rx="12" fill="#151426"/>
+  <path d="M0 16v126" stroke="#a795fa" stroke-width="5"/>
+  <g font-family="system-ui, sans-serif" font-style="italic">
+    <text x="28" y="57" fill="#9cf5ef" font-size="22">“Young man, in mathematics you don't understand</text>
+    <text x="28" y="86" fill="#9cf5ef" font-size="22">things. You just get used to them.”</text>
+    <text x="690" y="125" text-anchor="end" fill="#ff83bb" font-size="18">— John von Neumann</text>
+  </g>
+</svg>

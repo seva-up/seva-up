@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="160" viewBox="0 0 1000 160">
+  <defs>
+    <linearGradient id="wave"><stop stop-color="#65649e"/><stop offset="1" stop-color="#a38390"/></linearGradient>
+  </defs>
+  <path fill="url(#wave)" d="M0 0h1000v65c-133 41-277 62-438 37C365 71 185 70 0 99Z"/>
+  <path fill="#f2d6e8" fill-opacity=".26" d="M0 0h1000v83c-130-26-264-30-434-16C375 82 193 82 0 74Z"/>
+  <text x="481" y="89" text-anchor="middle" fill="#fff9fc" font-family="system-ui, sans-serif" font-size="66" font-weight="750">Hi, I'm Vsevolod</text>
+  <g transform="translate(786 61) rotate(34)">
+    <path d="M-12 8-24 25v15l16-9m20-23 12 17v15L8 31" fill="#f04c76"/>
+    <path d="M0-29c-25 16-23 42-11 60h22C23 13 25-13 0-29Z" fill="#efe9ff"/>
+    <path d="M0-29c-7 5-12 10-15 17h30C12-19 7-24 0-29Z" fill="#ec4474"/>
+    <circle r="8" fill="#6ba6ee" stroke="#5279b3" stroke-width="2"/>
+    <path d="M0 58c-12-10-12-23 0-23s12 13 0 23Z" fill="#ff9d59"/>
+    <path d="M0 51c-6-5-6-12 0-12s6 7 0 12Z" fill="#ffe1a0"/>
+  </g>
+</svg>

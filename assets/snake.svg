@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 128" width="920" height="128">
+  <rect width="920" height="128" rx="14" fill="#191a28"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="28" y="54" fill="#8fb9ff" font-size="25" font-weight="700">Contribution snake · @seva-up</text>
+    <text x="28" y="89" fill="#cbc7df" font-size="18">The animated contribution grid appears after the first workflow run.</text>
+  </g>
+</svg>
